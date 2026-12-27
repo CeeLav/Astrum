@@ -162,7 +162,9 @@ Astrum/
 
 ## 📄 许可证
 
-MIT License
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）。
+
+此前版本以 MIT License 发布，此前已授予的许可不受影响。第三方依赖、插件与素材仍遵循各自原有的许可证。
 
 ---
 
